@@ -15,6 +15,7 @@ stations = ['CHB', 'FKE', 'FKO', 'HED', 'JEJ', 'MTS', 'NGS',
             'NIG', 'OSK', 'PHM', 'SEO', 'SND', 'SNS', 'SPR', 
             'TKB', 'TKO', 'TYM', 'ULN', 'ULS', 'UTY', 'ZMY']
 
+
 ## set up working directory and folder 
 # folder destination
 folder_base = '/gucnas3/madeline/adnet' 
@@ -46,14 +47,16 @@ for year in range(start_year, end_year+1):
             for DD in days: 
             
                 file_name = PPP+YY+MM+DD + '.nc'
-                file_path = folder_base + '/' + YY+MM + ''
+                # file_path = folder_base + '/' + YY+MM + ''
+                file_path = folder_base + '/' + PPP + ''
                 
                 ## download file 
                 # download url 
                 url_base = 'https://www-lidar.nies.go.jp/AD-Net/ncdf/'
                 
                 # download url with file information
-                url = url_base + YY+MM + '/' + file_name
+                # url = url_base + YY+MM + '/' + file_name
+                url = url_base + PPP + '/' + file_name
                 
                 # url = 'https://www-lidar.nies.go.jp/AD-Net/ncdf/1801/TKO180101.nc' 
                 response = requests.get(url) 
