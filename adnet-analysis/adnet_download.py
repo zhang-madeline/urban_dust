@@ -38,25 +38,31 @@ for year in range(start_year, end_year+1):
         # add leading zero if needed to month var
         MM = str(MM).zfill(2)
         
+        # !! toggle for date download
         # make a folder if it doesn't already exist 
-        if not os.path.exists(YY+MM):
-            os.mkdir(YY+MM)
+        # if not os.path.exists(YY+MM):
+           # os.mkdir(YY+MM)
         
         for PPP in stations: 
+
+            # !! toggle for station download
+            # make a folder if it doesn't already exist
+            if not os.path.exists(PPP):
+                os.mkdir(PPP)
             
             for DD in days: 
             
                 file_name = PPP+YY+MM+DD + '.nc'
-                # file_path = folder_base + '/' + YY+MM + ''
-                file_path = folder_base + '/' + PPP + ''
+                # file_path = folder_base + '/' + YY+MM + '' # !! date download 
+                file_path = folder_base + '/' + PPP + ''     # !! station download
                 
                 ## download file 
                 # download url 
                 url_base = 'https://www-lidar.nies.go.jp/AD-Net/ncdf/'
                 
                 # download url with file information
-                # url = url_base + YY+MM + '/' + file_name
-                url = url_base + PPP + '/' + file_name
+                # url = url_base + YY+MM + '/' + file_name # !! date download
+                url = url_base + PPP + '/' + file_name     # !! station download 
                 
                 # url = 'https://www-lidar.nies.go.jp/AD-Net/ncdf/1801/TKO180101.nc' 
                 response = requests.get(url) 
