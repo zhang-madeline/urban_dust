@@ -1,0 +1,804 @@
+taskid: 0 hostname: r18n4
+ module_io_quilt_old.F        2931 T
+ Ntasks in X            4 , ntasks in Y            4
+  Domain # 1: dx = 27000.000 m
+REAL_EM V4.6.0 PREPROCESSOR
+git commit 0a11865f97680fdd6865b278ea29d910e5db3ed7 2 files changed, 16 insertions(+), 15 deletions(-)
+ *************************************
+ Parent domain
+ ids,ide,jds,jde            1         200           1         150
+ ims,ime,jms,jme           -4          57          -4          45
+ ips,ipe,jps,jpe            1          50           1          38
+ *************************************
+DYNAMICS OPTION: Eulerian Mass Coordinate
+   alloc_space_field: domain            1 ,              459075800  bytes allocated
+d01 2023-05-15_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-15_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-15_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-15_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-15_00:00:00 Timing for input          1 s.
+d01 2023-05-15_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-15_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-15_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Max map factor in domain 1 =  1.04. Scale the dt in the model accordingly.
+Using sfcprs2 to compute psfc
+d01 2023-05-15_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-15_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-15_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-15_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-15_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-15_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-15_00:00:00 Timing for processing          0 s.
+STARTING WITH BACKGROUND CHEMISTRY
+Subroutine input_chem_profile:
+READING GOCART BG AND/OR DUST and DMS REF FIELDS
+ mediation_integrate: med_read_wrf_chem_gocart_bg: Open file wrfchemi_gocart_bg_d01
+ mediation_integrate: med_read_wrf_chem_gocart_bg: Read gocart_bg at time 2023-05-15_00:00:00
+d01 2023-05-15_00:00:00 Timing for output          2 s.
+d01 2023-05-15_00:00:00 Timing for loop #    1 =          2 s.
+d01 2023-05-15_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-15_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-15_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-15_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-15_06:00:00 Timing for input          1 s.
+d01 2023-05-15_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-15_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-15_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-15_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-15_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-15_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-15_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-15_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-15_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-15_06:00:00 Timing for processing          0 s.
+d01 2023-05-15_06:00:00 Timing for output          0 s.
+d01 2023-05-15_06:00:00 Timing for loop #    2 =          1 s.
+d01 2023-05-15_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-15_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-15_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-15_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-15_12:00:00 Timing for input          1 s.
+d01 2023-05-15_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-15_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-15_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-15_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-15_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-15_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-15_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-15_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-15_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-15_12:00:00 Timing for processing          0 s.
+d01 2023-05-15_12:00:00 Timing for output          0 s.
+d01 2023-05-15_12:00:00 Timing for loop #    3 =          1 s.
+d01 2023-05-15_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-15_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-15_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-15_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-15_18:00:00 Timing for input          1 s.
+d01 2023-05-15_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-15_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-15_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-15_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-15_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-15_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-15_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-15_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-15_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-15_18:00:00 Timing for processing          0 s.
+d01 2023-05-15_18:00:00 Timing for output          0 s.
+d01 2023-05-15_18:00:00 Timing for loop #    4 =          1 s.
+d01 2023-05-16_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-16_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-16_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-16_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-16_00:00:00 Timing for input          1 s.
+d01 2023-05-16_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-16_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-16_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-16_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-16_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-16_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-16_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-16_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-16_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-16_00:00:00 Timing for processing          0 s.
+d01 2023-05-16_00:00:00 Timing for output          0 s.
+d01 2023-05-16_00:00:00 Timing for loop #    5 =          1 s.
+d01 2023-05-16_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-16_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-16_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-16_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-16_06:00:00 Timing for input          1 s.
+d01 2023-05-16_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-16_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-16_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-16_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-16_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-16_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-16_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-16_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-16_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-16_06:00:00 Timing for processing          0 s.
+d01 2023-05-16_06:00:00 Timing for output          0 s.
+d01 2023-05-16_06:00:00 Timing for loop #    6 =          1 s.
+d01 2023-05-16_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-16_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-16_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-16_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-16_12:00:00 Timing for input          1 s.
+d01 2023-05-16_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-16_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-16_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-16_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-16_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-16_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-16_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-16_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-16_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-16_12:00:00 Timing for processing          0 s.
+d01 2023-05-16_12:00:00 Timing for output          0 s.
+d01 2023-05-16_12:00:00 Timing for loop #    7 =          1 s.
+d01 2023-05-16_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-16_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-16_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-16_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-16_18:00:00 Timing for input          1 s.
+d01 2023-05-16_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-16_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-16_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-16_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-16_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-16_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-16_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-16_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-16_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-16_18:00:00 Timing for processing          0 s.
+d01 2023-05-16_18:00:00 Timing for output          0 s.
+d01 2023-05-16_18:00:00 Timing for loop #    8 =          1 s.
+d01 2023-05-17_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-17_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-17_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-17_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-17_00:00:00 Timing for input          1 s.
+d01 2023-05-17_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-17_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-17_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-17_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-17_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-17_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-17_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-17_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-17_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-17_00:00:00 Timing for processing          0 s.
+d01 2023-05-17_00:00:00 Timing for output          0 s.
+d01 2023-05-17_00:00:00 Timing for loop #    9 =          1 s.
+d01 2023-05-17_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-17_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-17_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-17_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-17_06:00:00 Timing for input          1 s.
+d01 2023-05-17_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-17_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-17_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-17_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-17_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-17_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-17_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-17_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-17_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-17_06:00:00 Timing for processing          0 s.
+d01 2023-05-17_06:00:00 Timing for output          0 s.
+d01 2023-05-17_06:00:00 Timing for loop #   10 =          1 s.
+d01 2023-05-17_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-17_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-17_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-17_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-17_12:00:00 Timing for input          1 s.
+d01 2023-05-17_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-17_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-17_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-17_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-17_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-17_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-17_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-17_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-17_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-17_12:00:00 Timing for processing          0 s.
+d01 2023-05-17_12:00:00 Timing for output          0 s.
+d01 2023-05-17_12:00:00 Timing for loop #   11 =          1 s.
+d01 2023-05-17_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-17_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-17_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-17_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-17_18:00:00 Timing for input          1 s.
+d01 2023-05-17_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-17_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-17_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-17_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-17_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-17_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-17_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-17_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-17_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-17_18:00:00 Timing for processing          0 s.
+d01 2023-05-17_18:00:00 Timing for output          0 s.
+d01 2023-05-17_18:00:00 Timing for loop #   12 =          1 s.
+d01 2023-05-18_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-18_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-18_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-18_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-18_00:00:00 Timing for input          1 s.
+d01 2023-05-18_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-18_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-18_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-18_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-18_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-18_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-18_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-18_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-18_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-18_00:00:00 Timing for processing          0 s.
+d01 2023-05-18_00:00:00 Timing for output          0 s.
+d01 2023-05-18_00:00:00 Timing for loop #   13 =          1 s.
+d01 2023-05-18_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-18_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-18_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-18_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-18_06:00:00 Timing for input          1 s.
+d01 2023-05-18_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-18_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-18_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-18_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-18_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-18_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-18_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-18_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-18_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-18_06:00:00 Timing for processing          0 s.
+d01 2023-05-18_06:00:00 Timing for output          0 s.
+d01 2023-05-18_06:00:00 Timing for loop #   14 =          1 s.
+d01 2023-05-18_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-18_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-18_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-18_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-18_12:00:00 Timing for input          1 s.
+d01 2023-05-18_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-18_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-18_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-18_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-18_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-18_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-18_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-18_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-18_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-18_12:00:00 Timing for processing          0 s.
+d01 2023-05-18_12:00:00 Timing for output          0 s.
+d01 2023-05-18_12:00:00 Timing for loop #   15 =          1 s.
+d01 2023-05-18_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-18_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-18_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-18_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-18_18:00:00 Timing for input          1 s.
+d01 2023-05-18_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-18_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-18_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-18_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-18_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-18_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-18_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-18_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-18_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-18_18:00:00 Timing for processing          0 s.
+d01 2023-05-18_18:00:00 Timing for output          0 s.
+d01 2023-05-18_18:00:00 Timing for loop #   16 =          1 s.
+d01 2023-05-19_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-19_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-19_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-19_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-19_00:00:00 Timing for input          1 s.
+d01 2023-05-19_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-19_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-19_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-19_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-19_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-19_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-19_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-19_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-19_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-19_00:00:00 Timing for processing          0 s.
+d01 2023-05-19_00:00:00 Timing for output          0 s.
+d01 2023-05-19_00:00:00 Timing for loop #   17 =          1 s.
+d01 2023-05-19_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-19_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-19_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-19_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-19_06:00:00 Timing for input          1 s.
+d01 2023-05-19_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-19_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-19_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-19_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-19_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-19_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-19_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-19_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-19_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-19_06:00:00 Timing for processing          0 s.
+d01 2023-05-19_06:00:00 Timing for output          0 s.
+d01 2023-05-19_06:00:00 Timing for loop #   18 =          1 s.
+d01 2023-05-19_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-19_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-19_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-19_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-19_12:00:00 Timing for input          1 s.
+d01 2023-05-19_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-19_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-19_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-19_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-19_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-19_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-19_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-19_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-19_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-19_12:00:00 Timing for processing          0 s.
+d01 2023-05-19_12:00:00 Timing for output          0 s.
+d01 2023-05-19_12:00:00 Timing for loop #   19 =          1 s.
+d01 2023-05-19_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-19_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-19_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-19_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-19_18:00:00 Timing for input          1 s.
+d01 2023-05-19_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-19_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-19_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-19_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-19_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-19_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-19_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-19_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-19_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-19_18:00:00 Timing for processing          0 s.
+d01 2023-05-19_18:00:00 Timing for output          0 s.
+d01 2023-05-19_18:00:00 Timing for loop #   20 =          1 s.
+d01 2023-05-20_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-20_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-20_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-20_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-20_00:00:00 Timing for input          1 s.
+d01 2023-05-20_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-20_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-20_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-20_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-20_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-20_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-20_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-20_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-20_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-20_00:00:00 Timing for processing          0 s.
+d01 2023-05-20_00:00:00 Timing for output          0 s.
+d01 2023-05-20_00:00:00 Timing for loop #   21 =          1 s.
+d01 2023-05-20_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-20_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-20_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-20_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-20_06:00:00 Timing for input          1 s.
+d01 2023-05-20_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-20_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-20_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-20_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-20_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-20_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-20_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-20_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-20_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-20_06:00:00 Timing for processing          0 s.
+d01 2023-05-20_06:00:00 Timing for output          0 s.
+d01 2023-05-20_06:00:00 Timing for loop #   22 =          1 s.
+d01 2023-05-20_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-20_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-20_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-20_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-20_12:00:00 Timing for input          1 s.
+d01 2023-05-20_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-20_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-20_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-20_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-20_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-20_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-20_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-20_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-20_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-20_12:00:00 Timing for processing          0 s.
+d01 2023-05-20_12:00:00 Timing for output          0 s.
+d01 2023-05-20_12:00:00 Timing for loop #   23 =          1 s.
+d01 2023-05-20_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-20_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-20_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-20_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-20_18:00:00 Timing for input          1 s.
+d01 2023-05-20_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-20_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-20_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-20_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-20_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-20_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-20_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-20_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-20_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-20_18:00:00 Timing for processing          0 s.
+d01 2023-05-20_18:00:00 Timing for output          0 s.
+d01 2023-05-20_18:00:00 Timing for loop #   24 =          1 s.
+d01 2023-05-21_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-21_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-21_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-21_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-21_00:00:00 Timing for input          1 s.
+d01 2023-05-21_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-21_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-21_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-21_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-21_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-21_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-21_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-21_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-21_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-21_00:00:00 Timing for processing          0 s.
+d01 2023-05-21_00:00:00 Timing for output          0 s.
+d01 2023-05-21_00:00:00 Timing for loop #   25 =          1 s.
+d01 2023-05-21_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-21_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-21_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-21_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-21_06:00:00 Timing for input          1 s.
+d01 2023-05-21_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-21_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-21_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-21_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-21_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-21_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-21_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-21_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-21_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-21_06:00:00 Timing for processing          0 s.
+d01 2023-05-21_06:00:00 Timing for output          0 s.
+d01 2023-05-21_06:00:00 Timing for loop #   26 =          1 s.
+d01 2023-05-21_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-21_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-21_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-21_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-21_12:00:00 Timing for input          1 s.
+d01 2023-05-21_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-21_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-21_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-21_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-21_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-21_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-21_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-21_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-21_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-21_12:00:00 Timing for processing          0 s.
+d01 2023-05-21_12:00:00 Timing for output          0 s.
+d01 2023-05-21_12:00:00 Timing for loop #   27 =          1 s.
+d01 2023-05-21_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-21_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-21_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-21_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-21_18:00:00 Timing for input          1 s.
+d01 2023-05-21_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-21_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-21_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-21_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-21_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-21_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-21_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-21_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-21_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-21_18:00:00 Timing for processing          0 s.
+d01 2023-05-21_18:00:00 Timing for output          0 s.
+d01 2023-05-21_18:00:00 Timing for loop #   28 =          1 s.
+d01 2023-05-22_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-22_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-22_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-22_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-22_00:00:00 Timing for input          1 s.
+d01 2023-05-22_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-22_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-22_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-22_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-22_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-22_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-22_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-22_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-22_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-22_00:00:00 Timing for processing          0 s.
+d01 2023-05-22_00:00:00 Timing for output          0 s.
+d01 2023-05-22_00:00:00 Timing for loop #   29 =          1 s.
+d01 2023-05-22_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-22_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-22_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-22_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-22_06:00:00 Timing for input          1 s.
+d01 2023-05-22_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-22_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-22_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-22_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-22_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-22_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-22_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-22_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-22_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-22_06:00:00 Timing for processing          0 s.
+d01 2023-05-22_06:00:00 Timing for output          0 s.
+d01 2023-05-22_06:00:00 Timing for loop #   30 =          1 s.
+d01 2023-05-22_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-22_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-22_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-22_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-22_12:00:00 Timing for input          1 s.
+d01 2023-05-22_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-22_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-22_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-22_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-22_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-22_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-22_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-22_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-22_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-22_12:00:00 Timing for processing          0 s.
+d01 2023-05-22_12:00:00 Timing for output          0 s.
+d01 2023-05-22_12:00:00 Timing for loop #   31 =          1 s.
+d01 2023-05-22_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-22_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-22_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-22_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-22_18:00:00 Timing for input          1 s.
+d01 2023-05-22_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-22_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-22_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-22_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-22_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-22_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-22_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-22_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-22_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-22_18:00:00 Timing for processing          0 s.
+d01 2023-05-22_18:00:00 Timing for output          0 s.
+d01 2023-05-22_18:00:00 Timing for loop #   32 =          1 s.
+d01 2023-05-23_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-23_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-23_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-23_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-23_00:00:00 Timing for input          1 s.
+d01 2023-05-23_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-23_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-23_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-23_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-23_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-23_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-23_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-23_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-23_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-23_00:00:00 Timing for processing          0 s.
+d01 2023-05-23_00:00:00 Timing for output          0 s.
+d01 2023-05-23_00:00:00 Timing for loop #   33 =          1 s.
+d01 2023-05-23_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-23_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-23_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-23_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-23_06:00:00 Timing for input          1 s.
+d01 2023-05-23_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-23_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-23_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-23_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-23_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-23_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-23_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-23_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-23_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-23_06:00:00 Timing for processing          0 s.
+d01 2023-05-23_06:00:00 Timing for output          0 s.
+d01 2023-05-23_06:00:00 Timing for loop #   34 =          1 s.
+d01 2023-05-23_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-23_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-23_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-23_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-23_12:00:00 Timing for input          1 s.
+d01 2023-05-23_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-23_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-23_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-23_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-23_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-23_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-23_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-23_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-23_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-23_12:00:00 Timing for processing          0 s.
+d01 2023-05-23_12:00:00 Timing for output          0 s.
+d01 2023-05-23_12:00:00 Timing for loop #   35 =          1 s.
+d01 2023-05-23_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-23_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-23_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-23_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-23_18:00:00 Timing for input          1 s.
+d01 2023-05-23_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-23_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-23_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-23_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-23_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-23_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-23_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-23_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-23_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-23_18:00:00 Timing for processing          0 s.
+d01 2023-05-23_18:00:00 Timing for output          0 s.
+d01 2023-05-23_18:00:00 Timing for loop #   36 =          1 s.
+d01 2023-05-24_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-24_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-24_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-24_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-24_00:00:00 Timing for input          1 s.
+d01 2023-05-24_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-24_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-24_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-24_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-24_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-24_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-24_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-24_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-24_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-24_00:00:00 Timing for processing          0 s.
+d01 2023-05-24_00:00:00 Timing for output          0 s.
+d01 2023-05-24_00:00:00 Timing for loop #   37 =          1 s.
+d01 2023-05-24_06:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-24_06:00:00  Input data is acceptable to use: met_em.d01.2023-05-24_06:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-24_06:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-24_06:00:00 Timing for input          1 s.
+d01 2023-05-24_06:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-24_06:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-24_06:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-24_06:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-24_06:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-24_06:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-24_06:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-24_06:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-24_06:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-24_06:00:00 Timing for processing          0 s.
+d01 2023-05-24_06:00:00 Timing for output          0 s.
+d01 2023-05-24_06:00:00 Timing for loop #   38 =          1 s.
+d01 2023-05-24_12:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-24_12:00:00  Input data is acceptable to use: met_em.d01.2023-05-24_12:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-24_12:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-24_12:00:00 Timing for input          1 s.
+d01 2023-05-24_12:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-24_12:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-24_12:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-24_12:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-24_12:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-24_12:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-24_12:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-24_12:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-24_12:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-24_12:00:00 Timing for processing          0 s.
+d01 2023-05-24_12:00:00 Timing for output          0 s.
+d01 2023-05-24_12:00:00 Timing for loop #   39 =          1 s.
+d01 2023-05-24_18:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-24_18:00:00  Input data is acceptable to use: met_em.d01.2023-05-24_18:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-24_18:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-24_18:00:00 Timing for input          1 s.
+d01 2023-05-24_18:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-24_18:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-24_18:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-24_18:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-24_18:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-24_18:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-24_18:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-24_18:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-24_18:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-24_18:00:00 Timing for processing          0 s.
+d01 2023-05-24_18:00:00 Timing for output          0 s.
+d01 2023-05-24_18:00:00 Timing for loop #   40 =          1 s.
+d01 2023-05-25_00:00:00  Yes, this special data is acceptable to use: OUTPUT FROM METGRID V4.6.0
+d01 2023-05-25_00:00:00  Input data is acceptable to use: met_em.d01.2023-05-25_00:00:00.nc
+ metgrid input_wrf.F first_date_input = 2023-05-25_00:00:00
+ metgrid input_wrf.F first_date_nml = 2023-05-15_00:00:00
+d01 2023-05-25_00:00:00 Timing for input          1 s.
+d01 2023-05-25_00:00:00          flag_soil_layers read from met_em file is  1
+d01 2023-05-25_00:00:00 Turning off use of MAX WIND level data in vertical interpolation
+d01 2023-05-25_00:00:00 Turning off use of TROPOPAUSE level data in vertical interpolation
+Using sfcprs2 to compute psfc
+d01 2023-05-25_00:00:00 COMMENT: Using monthly climatology aerosols
+d01 2023-05-25_00:00:00 Vertically-interpolating QNWFA climatology from WPS data to fill scalar
+d01 2023-05-25_00:00:00 Vertically-interpolating QNIFA climatology from WPS data to fill scalar
+d01 2023-05-25_00:00:00 Old data, no inland lake information
+ Assume Noah LSM input
+d01 2023-05-25_00:00:00 Calculating anthropogenic surface emissions of QNWFA using climatology
+d01 2023-05-25_00:00:00 Setting surface emissions of QNIFA to zero
+d01 2023-05-25_00:00:00 Timing for processing          0 s.
+d01 2023-05-25_00:00:00 Timing for output          0 s.
+d01 2023-05-25_00:00:00 Timing for loop #   41 =          1 s.
+d01 2023-05-25_00:00:00 real_em: SUCCESS COMPLETE REAL_EM INIT
+HDF5-DIAG: Error detected in HDF5 (1.14.3) thread 0:
+  #000: H5FD.c line 373 in H5FDunregister(): not a file driver
+    major: Invalid arguments to routine
+    minor: Inappropriate type
