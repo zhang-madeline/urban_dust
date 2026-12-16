@@ -86,7 +86,7 @@
  &physics
  num_land_cat                        = 20,
  mp_physics                          = 28,
- progn                               = 1,
+ progn                               = 0,
  ra_lw_physics                       = 4,
  ra_sw_physics                       = 4,
  radt                                = 15,
@@ -177,7 +177,7 @@
  bio_emiss_opt                       = 0,
  ne_area                             = 0,
  dust_opt                            = 1,
-! dust_emis			     = 1,
+ ! dust_emis			     = 1, 
  dmsemis_opt                         = 0,
  seas_opt                            = 0,
  depo_fact                           = 0.25,
@@ -187,8 +187,8 @@
  aer_ic_opt                          = 1,
  gaschem_onoff                       = 1,
  aerchem_onoff                       = 1,
- wetscav_onoff                       = 1,
- cldchem_onoff                       = 1,
+ wetscav_onoff                       = 0, ! maybe =1 for 301
+ cldchem_onoff                       = 0, ! maybe =1 for 301
  vertmix_onoff                       = 1,
  chem_conv_tr                        = 0,
  conv_tr_wetscav                     = 0,
@@ -196,7 +196,7 @@
  biomass_burn_opt                    = 0,
  have_bcs_chem                       = .false.,
  aer_ra_feedback                     = 1,
- ! aer_opt			     = 0,
+ ! aer_opt 			     = 0, 
  aer_op_opt                          = 2,
  opt_pars_out                        = 1,
  diagnostic_chem                     = 0,
