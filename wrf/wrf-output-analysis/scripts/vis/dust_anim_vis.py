@@ -7,8 +7,9 @@ from matplotlib.animation import FuncAnimation, FFMpegWriter, PillowWriter
 import cartopy.crs as ccrs
 from netCDF4 import Dataset
 
-filepath = "/gs/bs/tga-guc-lab/users/madeline/simulations/dust_test/wrf_chem/ea_real/v2-domain/"
-outdir   = "dust_plots"
+filepath = "/gs/bs/tga-guc-lab/users/madeline/simulations/dust_test/outputs/sens_exp/mp28-chem300-dust1/"
+outdir   = "dust_anim"
+outfile  = "mp28-chem300-dust1"
 os.makedirs(outdir, exist_ok=True)
 
 files = sorted(glob.glob(os.path.join(filepath, "wrfout_d01_*")))
@@ -87,13 +88,13 @@ anim = FuncAnimation(fig, update, frames=len(fields), interval=200, blit=False)
 # ---------- Save ----------
 # MP4 (needs ffmpeg installed): smaller and smoother
 try:
-    anim.save(os.path.join(outdir, "dust_animation.mp4"),
+    anim.save(os.path.join(outdir, outfile+".mp4"),
               writer=FFMpegWriter(fps=5, bitrate=3000), dpi=150)
     print("Saved MP4")
 except Exception as e:
     #print("MP4 failed (is ffmpeg installed?):", e)
     # GIF (no ffmpeg needed)
-    anim.save(os.path.join(outdir, "dust_animation.gif"),
+    anim.save(os.path.join(outdir, outfile+".gif"),
           writer=PillowWriter(fps=25), dpi=100)
     print("Saved GIF")
 
