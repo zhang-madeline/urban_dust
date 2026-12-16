@@ -9,7 +9,7 @@ from netCDF4 import Dataset
 
 filepath = "/gs/bs/tga-guc-lab/users/madeline/simulations/dust_test/outputs/sens_exp/mp28-chem300-dust1/"
 outdir   = "dust_anim"
-outfile  = "mp28-chem300-dust1"
+outfile  = "mp28-chem300-dust1_anim"
 os.makedirs(outdir, exist_ok=True)
 
 files = sorted(glob.glob(os.path.join(filepath, "wrfout_d01_*")))
